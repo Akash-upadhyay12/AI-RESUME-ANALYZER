@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">AI Resume Analyzer</div>
+
+        <ul>
+            <li>Home</li>
+            <li>History</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <div class="left">
+
+            <h1>Analyze Your Resume with AI</h1>
+
+            <p>
+                Get Resume Score, ATS Analysis, Missing Skills and
+                Improvement Suggestions instantly.
+            </p>
+
+            <div class="input-box">
+
+                <label>Target Job Role</label>
+
+                <input
+                    type="text"
+                    id="role"
+                    placeholder="Example : Java Developer">
+
+                <label>Paste Resume</label>
+
+                <textarea
+                    id="resume"
+                    placeholder="Paste your resume here..."></textarea>
+
+                <button id="analyzeBtn">
+                    Analyze Resume
+                </button>
+
+                <button id="clearBtn">
+                    Clear
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="right">
+
+            <div class="card score-card">
+
+                <h2>Resume Score</h2>
+
+                <div class="score">
+                    --
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Strengths</h3>
+
+                <p id="strength">
+                    Your strengths will appear here.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Missing Skills</h3>
+
+                <p id="missing">
+                    Missing skills will appear here.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>ATS Suggestions</h3>
+
+                <p id="ats">
+                    ATS improvement tips will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
